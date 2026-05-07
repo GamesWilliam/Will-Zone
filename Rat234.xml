@@ -1,0 +1,66 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+Rat234
+</name>
+</assembly>
+<members>
+<member name="T:Rat234.ConsoleEx">
+	<summary>
+ Provides extensions to the Console Class.
+ </summary>
+</member><member name="P:Rat234.IniFile.Group.Values">
+	<summary>
+ Allows access to the Values within the Group.
+ </summary>
+</member><member name="P:Rat234.IniFile.Group.Name">
+	<summary>
+ Gets or Sets the name of this Group.
+ </summary>
+</member><member name="M:Rat234.IniFile.Group.ValueExists(System.String)">
+	<summary>
+ Indicates whether the the value with the specified name exists in this Group.
+ </summary>
+	<param name="valueName">The name of the Value to search for.</param>
+</member><member name="T:Rat234.IniFile.Group">
+	<summary>
+ Represents a group of related Values.
+ </summary>
+</member><member name="T:Rat234.IniFile.Value">
+	<summary>
+ Represents a Name=Value pair.
+ </summary>
+</member><member name="P:Rat234.MyComputer.Wallpaper">
+	<summary>
+ Allows you to change the desktop wallpaper.
+ </summary>
+</member><member name="P:Rat234.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:Rat234.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:Rat234.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="M:Rat234.Extensions.Join``1(``0[],System.String)">
+	<summary>
+ Returns a String containing all the elements in the Array, separated by String <paramref name="b"/>.
+ </summary>
+</member><member name="M:Rat234.Extensions.Resize(System.Drawing.Bitmap,System.Int16)">
+	<summary>
+ Resizes a bitmap.
+ </summary>
+	<param name="Scale">Factor of scaling. Positive to grow, negative to shrink. Cannot be zero.</param>
+</member><member name="M:Rat234.Extensions.Blend(System.Drawing.Color,System.Drawing.Color)">
+	<summary>
+ Blends two colors. Color <paramref name="back"/> must be opaque.
+ </summary>
+</member>
+</members>
+</doc>

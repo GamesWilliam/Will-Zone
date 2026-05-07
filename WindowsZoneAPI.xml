@@ -1,0 +1,43 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+WindowsZoneAPI
+</name>
+</assembly>
+<members>
+<member name="M:WindowsZoneAPI.Module1.AdjustH(System.Int32)">
+	<summary>
+ Converts an X value from screen coordinates to form coordinates.
+ </summary>
+</member><member name="M:WindowsZoneAPI.Module1.AdjustV(System.Int32)">
+	<summary>
+ Converts a Y value from screen coordinates to form coordinates.
+ </summary>
+</member><member name="M:WindowsZoneAPI.Module1.AdjustPoint(System.Drawing.Point)">
+	<summary>
+ Converts a point from screen coordinates to form coordinates.
+ </summary>
+</member><member name="M:WindowsZoneAPI.Module1.AdjustRect(System.Drawing.Rectangle)">
+	<summary>
+ Converts a rectangle from screen coordinates to form coordinates.
+ </summary>
+</member><member name="M:WindowsZoneAPI.Module1.UnAdjustH(System.Int32)">
+	<summary>
+ Converts an X value from form coordinates to screen coordinates.
+ </summary>
+</member><member name="M:WindowsZoneAPI.Module1.UnAdjustV(System.Int32)">
+	<summary>
+ Converts a Y value from form coordinates to screen coordinates.
+ </summary>
+</member><member name="M:WindowsZoneAPI.Module1.UnAdjustPoint(System.Drawing.Point)">
+	<summary>
+ Converts a point from form coordinates to screen coordinates.
+ </summary>
+</member><member name="M:WindowsZoneAPI.Module1.UnAdjustRect(System.Drawing.Rectangle)">
+	<summary>
+ Converts a rectangle from form coordinates to screen coordinates.
+ </summary>
+</member>
+</members>
+</doc>
